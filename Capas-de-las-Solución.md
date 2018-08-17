@@ -15,3 +15,8 @@ _El modelo de dominio, es una proyecto de tipo **Class Library  NET Core**, debe
 
 ### Infrastructure (Infrastructure Layer)
 _La capa Infraestructura, es un proyecto de tipo **Class Library  NET Core**, esta encargada de realizar las operaciones de persistencia de datos, dicho esto es necesario resalta que la implementación esta basada en el marco Entity Framawork Core, estableciendo los Repositories, UnitOfWork con DbContext como base._
+
+# Dependencias entre capas
+_Normalmente existen comunicación entre Layers y están comprendidas como **dependencia**, es por lo mismo que cada proyecto contemplara una dependencia con otro proyecto, y esta implementada por medio de **Dependency Injection**._
+
+![Dependencia Entre Layers - DDD](https://github.com/JohanVillegas/BaseSolution/blob/master/img/DependenciaV2.png)
