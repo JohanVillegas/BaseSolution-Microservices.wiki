@@ -1,5 +1,5 @@
 # BaseSolution
-* [Inicio][home]
+* [Home][home]
 * [Capas de la Solución][capas]
 
 
