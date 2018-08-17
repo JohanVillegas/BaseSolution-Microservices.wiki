@@ -1,8 +1,8 @@
 # Welcome to the BaseSolution wiki!
 
-Te damos la bienvenida a nuestra Documentación, que se basa en un guía de como esta estructurado el repositorio y mas que todo el **BaseSolution**. Esta guía esta enfocada en realizar paso por paso los diferentes componentes, mediante a fases de implementación.
+_Te damos la bienvenida a nuestra Documentación, que se basa en un guía de como esta estructurado el repositorio y mas que todo el **BaseSolution**. Esta guía esta enfocada en realizar paso por paso los diferentes componentes, mediante a fases de implementación._
 
-Puedes seguir esta guía para comenzar tu proyecto con las tecnologías:
+_Puedes seguir esta guía para comenzar tu proyecto con las tecnologías:_
 * NET CORE 2.1
 * Docker 
 * MediatR
@@ -11,7 +11,7 @@ Puedes seguir esta guía para comenzar tu proyecto con las tecnologías:
 * Fluent API
 * Swagger
 
-Y manejando patrones de diseño como arquitectónico y de estilo:
+_Y manejando patrones de diseño como arquitectónico y de estilo:_
 * Microservices
 * DDD
 * SOLID principles 
