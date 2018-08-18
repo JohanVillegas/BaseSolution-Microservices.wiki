@@ -1,7 +1,7 @@
 # BaseSolution
    * [Home][home]
    * [Capas de la Solución][capas]
-## [Fase I][fase1]
+## [Fase I][fase1] 
    * [Domain Model Layer][domain model layer f1]
    * [Infrastructure Layer][infrastructure layer f1]
    * [Application Layer][application layer f1]
@@ -9,7 +9,7 @@
 
 [home]: https://github.com/JohanVillegas/BaseSolution/wiki
 [capas]: https://github.com/JohanVillegas/BaseSolution/wiki/Capas-de-la-Soluci%C3%B3n
-[fase1]:[https://github.com/JohanVillegas/BaseSolution-Microservices/wiki/Fase-I]
+[fase1]:https://github.com/JohanVillegas/BaseSolution-Microservices/wiki/Fase-I
 [domain model layer f1]: https://github.com/JohanVillegas/BaseSolution/wiki/Fase-I----Domain-Model-Layer
 [infrastructure layer f1]: https://github.com/JohanVillegas/BaseSolution/wiki/Fase-I---Infrastructure-Layer
 [application layer f1]: https://github.com/JohanVillegas/BaseSolution/wiki/Fase-I----Application-Layer
