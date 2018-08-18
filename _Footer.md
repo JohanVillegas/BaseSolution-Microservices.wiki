@@ -1,1 +1,1 @@
-_Autor:_ **Johan Villegas**
+_Autor:_ **Johan Villegas** - _Ingeniero de Sistemas_
