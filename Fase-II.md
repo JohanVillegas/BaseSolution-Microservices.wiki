@@ -3,7 +3,11 @@ La segunda fase va relacionada con las **implementaciones** de ciertos **compone
 
 Para terminar este fase, es de entender que toda **API** contienes infinidades de recursos, que son necesarios exponer para que los clientes puedas realizar sus diferentes implementación, es por ellos que con **Swagger** podemos generar un documentación Limpia y amigable de como implementar las API y su composición.  
 
-_Dicho esto vamos a ir especificando cada sección de cada proyecto, para así tener un nivel de comprensión desde el mas bajo nivel alta el mas alto._
+_Dicho esto vamos a ir especificando cada sección de cada proyecto, para así tener un nivel de comprensión desde el mas bajo nivel alta el mas alto._ 
+ 
+* _(v)_ : Validaciones
+* _(e)_ : Excepciones 
+* _(s)_ : Swagger
 
 # Contenido
 ### Capa Dominio
