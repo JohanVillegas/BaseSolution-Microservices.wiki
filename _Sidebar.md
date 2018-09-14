@@ -21,4 +21,4 @@
 
 [fase2]:https://github.com/JohanVillegas/BaseSolution-Microservices/wiki/Fase-II
 [swagger f2]:https://github.com/JohanVillegas/BaseSolution-Microservices/wiki/Fase-II----Swagger
-[Validations f2]:https://github.com/JohanVillegas/BaseSolution-Microservices/wiki/Fase-II----Validaciones
+[Validations f2]:https://github.com/JohanVillegas/BaseSolution-Microservices/wiki/Fase-II----Validations
