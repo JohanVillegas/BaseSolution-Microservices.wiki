@@ -23,3 +23,8 @@ El trabajo fuerte para realizar una implementacion de excepciones controladas, e
 
 ![ExceptionControlFilterService](https://github.com/JohanVillegas/BaseSolution/blob/master/img/ExceptionControlFilterService.png) 
 
+
+**Como resultado podemos ver que la excepcion que se realiza en la capa de dominio es controlada**
+
+![ExceptionResult](https://github.com/JohanVillegas/BaseSolution/blob/master/img/resultException.png) 
+
