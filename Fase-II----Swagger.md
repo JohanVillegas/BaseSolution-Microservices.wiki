@@ -1,3 +1,6 @@
+### Puede visualizar los commit de esta fase : [`Branch Swagger`](https://github.com/JohanVillegas/BaseSolution-Microservices/tree/swagger)
+
+
 ## API Layer
 La siguiente implementacion de **Swagger ** es simple y fácil de realizar, en este caso vamos a descargar por **NuGet **el parquete **NSwag.AspNetCore** en el proyecto **API**
 
