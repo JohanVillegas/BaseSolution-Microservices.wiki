@@ -1,3 +1,5 @@
+### Puede visualizar los commit de esta fase : [`Branch ExceptionDomainModel`](https://github.com/JohanVillegas/BaseSolution-Microservices/tree/ExceptionDomainModel)
+
 ## Domain Layer
 Uno de los aspectos fundamentales en un sistema, es el manejo de las excepciones, en este ámbito, vamos a realizar una implementacion que nos ayudara a enviar de forma optima dichos mensajes, que se van desarrollando en toda la aplicación. 
 
