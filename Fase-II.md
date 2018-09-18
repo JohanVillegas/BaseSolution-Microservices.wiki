@@ -8,6 +8,7 @@ _Dicho esto vamos a ir especificando cada sección de cada proyecto, para así t
 * _(v)_ : Validaciones
 * _(e)_ : Excepciones 
 * _(s)_ : Swagger
+* _(l)_ : Log
 
 # Contenido
 ### Capa Dominio
@@ -23,8 +24,4 @@ _Dicho esto vamos a ir especificando cada sección de cada proyecto, para así t
 * _(e)_ Creación de folder **Infrastruture** para el control de excepciones que vengas de cualquier nivel de la aplicación
 * _(e)_ Creación de clase **HttpGlobalExceptionFilter** para la manipulación de la excepción. 
 * _(e)_ Implementación del servicio de filtro de control de excepciones (Startup) 
-
-
-### Aspectos faltante a tratar por los momentos
-* Implementar mensajes **Log**
-* ... 
+* _(l)_ Implementar mensajes **Log**
