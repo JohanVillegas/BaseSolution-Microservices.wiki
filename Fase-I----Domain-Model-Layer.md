@@ -1,3 +1,5 @@
+### Puede visualizar solo los commit de esta fase : [`Branch DomainModelLayer`](https://github.com/JohanVillegas/BaseSolution-Microservices/tree/DomainModelLayer)
+
 ## 1. Domain Model Layer
 El modelo de dominio debe capturar las reglas, el comportamiento, el lenguaje de negocios y las restricciones del contexto delimitado o microservicio de negocio que representa.
 
