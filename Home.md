@@ -10,6 +10,7 @@ _Puedes seguir esta guía para comenzar tu proyecto con las tecnologías:_
 * Migrations
 * Fluent API
 * Swagger
+* NLog
 
 _Y manejando patrones de diseño como arquitectónico y de estilo:_
 * Microservices
