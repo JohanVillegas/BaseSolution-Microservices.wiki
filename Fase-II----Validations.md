@@ -1,3 +1,5 @@
+### Puede visualizar los commit de esta fase : [`Branch Validations`](https://github.com/JohanVillegas/BaseSolution-Microservices/tree/Validations)
+
 ## Application Layer
 Existen diferentes formas de realizar las validaciones en la capa de aplicación, en este caso vamos a utilizar un paquete que nos va a facilitar dicha validaciones, para realizar dicha implementacion necesitamos descargar por NuGet el siguiente paquete **FluentValidation.AspNetCore** 
 
