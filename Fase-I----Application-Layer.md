@@ -1,3 +1,5 @@
+### Puede visualizar los commit de esta fase : [`Branch ApplicationLayer`](https://github.com/JohanVillegas/BaseSolution-Microservices/tree/ApplicationLayer)
+
 ## 3. Application Layer
 En la capa de aplicación se destacan las solicitudes y consultas por medio de **Command**, CommandHandler, **Query** y QueryHandler, que necesita la aplicación para su **presentación**, además de **validaciones de entrada** para su respectiva funcionalidades, todo esto con una libreria que nos permite tener una cominicacion sin dependencia entre ellas **MediatR**. 
 
