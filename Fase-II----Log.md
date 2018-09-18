@@ -1,3 +1,5 @@
+### Puede visualizar los commit de esta fase : [`Branch Log`](https://github.com/JohanVillegas/BaseSolution-Microservices/tree/Log)
+
 ## API Layer
 Para realizar una implementacion de log, debemos entender para que lo necesitamos y con que fin lo vas a utilizar, para ello, en esta practica, vamos a implementarlo para capturar los errores de excepciones y escribirlo en un archivo.
 
